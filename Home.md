@@ -1,2 +1,2 @@
-# Pseudo3D wiki coming soon!
-When I get the time and as the Pseudo3D API matures, I will fill out this wiki so others know how to use this.
+# Pseudo3D Wiki Coming Soon!
+As the Pseudo3D API matures, this wiki will begin to be filled out. Until then, if you wish to use this project, please view the information in the readme to get a basic idea of how to use it.
