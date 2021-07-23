@@ -1,0 +1,1 @@
+You can find the latest JavaDocs [here](https://jeremynoesen.github.io/Pseudo3D/javadoc). These are automatically generated from the main branch with every commit and pull request. JavaDocs for any other branch will not be provided.
